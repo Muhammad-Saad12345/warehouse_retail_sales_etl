@@ -1,0 +1,56 @@
+2026-01-21 23:01:06.522207 | Load Failed | [Errno 2] No such file or directory: 'data/processed/warehouse_retail_processed_latest.csv'
+2026-01-21 23:07:53.843659 | Load Failed | ('The SQL contains 4 parameter markers, but 3 parameters were supplied', 'HY000')
+2026-01-21 23:10:51.677277 | Load Failed | ('The SQL contains 4 parameter markers, but 3 parameters were supplied', 'HY000')
+2026-01-21 23:14:28.592050 | Load Failed | ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+2026-01-21 23:16:13.435108 | Load Failed | ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+2026-01-21 23:26:00.883456 | Load Failed | ('The SQL contains 4 parameter markers, but 3 parameters were supplied', 'HY000')
+2026-01-21 23:26:14.171569 | Load Failed | ('The SQL contains 4 parameter markers, but 3 parameters were supplied', 'HY000')
+2026-01-21 23:35:55.995504 | Load Failed | ('The SQL contains 4 parameter markers, but 3 parameters were supplied', 'HY000')
+2026-01-22 00:08:27.922913 | Using processed file: data/processed\warehouse_retail_processed_20260120_153518.csv
+2026-01-22 00:08:27.993253 | dim_date loaded successfully
+2026-01-22 00:08:28.295650 | dim_supplier loaded successfully
+2026-01-22 00:08:34.995737 | dim_item loaded successfully
+2026-01-22 00:08:35.427481 | Load failed ❌: ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+2026-01-22 00:12:09.978831 | Using processed file: data/processed\warehouse_retail_processed_20260120_153518.csv
+2026-01-22 00:12:10.037581 | dim_date loaded successfully
+2026-01-22 00:12:10.143740 | dim_supplier loaded successfully
+2026-01-22 00:12:14.795300 | dim_item loaded successfully
+2026-01-22 00:12:15.084597 | Load failed ❌: 'NoneType' object is not subscriptable
+2026-01-22 00:15:19.676324 | Load failed ❌: [Errno 2] No such file or directory: 'data/processed/warehouse_retail_processed_latest.csv'
+2026-01-22 00:16:09.063966 | Load failed ❌: name 'USERNAME' is not defined
+2026-01-22 00:17:14.731965 | Load failed ❌: ('28000', "[28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456) (SQLDriverConnect); [28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456)")
+2026-01-22 14:54:39.354887 | Load failed ❌: ('28000', "[28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456) (SQLDriverConnect); [28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456)")
+2026-01-22 15:09:11.171445 | Load failed ❌: ('28000', "[28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456) (SQLDriverConnect); [28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456)")
+2026-01-22 15:09:40.473686 | Load failed ❌: ('28000', "[28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456) (SQLDriverConnect); [28000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user ''. (18456)")
+2026-01-22 15:17:28.122261 | Using processed file: data/processed\warehouse_retail_processed_20260120_153518 copy.csv
+2026-01-22 15:17:28.378464 | Load failed: 'pyodbc.Connection' object has no attribute 'fast_executemany'
+2026-01-22 15:18:50.243861 | Using processed file: data/processed\warehouse_retail_processed_20260120_153518 copy.csv
+2026-01-22 15:18:50.417740 | Load failed: 'pyodbc.Connection' object has no attribute 'fast_executemany'
+2026-01-22 15:20:40.230552 | Using processed file: data/processed\warehouse_retail_processed_20260120_153518 copy.csv
+2026-01-22 15:20:40.775704 | Load failed: ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+2026-01-22 15:23:09.331604 | Using processed file: data/processed\warehouse_retail_processed_20260120_153518 copy.csv
+2026-01-22 15:23:14.976565 | Load failed: ('42000', '[42000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+2026-01-22 15:26:27.868547 | Using processed file: data/processed\warehouse_retail_processed_20260120_153518 copy.csv
+2026-01-22 15:26:32.714161 | Load failed: 'NoneType' object is not subscriptable
+2026-01-22 15:37:50.136149 | SKIPPED ROW: Missing Dim ID for Item 107
+2026-01-22 15:37:50.473273 | SKIPPED ROW: Missing Dim ID for Item 113
+2026-01-22 15:37:50.636381 | SKIPPED ROW: Missing Dim ID for Item 115
+2026-01-22 15:37:50.713171 | SKIPPED ROW: Missing Dim ID for Item 117
+2026-01-22 15:37:50.744111 | SKIPPED ROW: Missing Dim ID for Item 118
+2026-01-22 15:37:50.810060 | SKIPPED ROW: Missing Dim ID for Item 119
+2026-01-22 15:37:50.863167 | SKIPPED ROW: Missing Dim ID for Item 120
+2026-01-22 15:37:51.047968 | SKIPPED ROW: Missing Dim ID for Item 123
+2026-01-22 15:37:51.252882 | SKIPPED ROW: Missing Dim ID for Item 1279
+2026-01-22 15:37:53.213007 | SKIPPED ROW: Missing Dim ID for Item 2
+2026-01-22 15:38:04.787436 | SUCCESS: Data Loaded to SQL Server
+2026-01-22 15:39:54.218359 | SKIPPED ROW: Missing Dim ID for Item 107
+2026-01-22 15:39:54.451846 | SKIPPED ROW: Missing Dim ID for Item 113
+2026-01-22 15:39:54.569350 | SKIPPED ROW: Missing Dim ID for Item 115
+2026-01-22 15:39:54.629544 | SKIPPED ROW: Missing Dim ID for Item 117
+2026-01-22 15:39:54.655021 | SKIPPED ROW: Missing Dim ID for Item 118
+2026-01-22 15:39:54.708945 | SKIPPED ROW: Missing Dim ID for Item 119
+2026-01-22 15:39:54.751880 | SKIPPED ROW: Missing Dim ID for Item 120
+2026-01-22 15:39:54.885897 | SKIPPED ROW: Missing Dim ID for Item 123
+2026-01-22 15:39:55.057992 | SKIPPED ROW: Missing Dim ID for Item 1279
+2026-01-22 15:39:56.636126 | SKIPPED ROW: Missing Dim ID for Item 2
+2026-01-22 15:40:07.761507 | SUCCESS: Data Loaded to SQL Server
